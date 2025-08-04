@@ -1,6 +1,8 @@
 {
 	"name": "queue-clearable-microtask",
 	"version": "0.0.1",
+	"type": "module",
+	"types": "./src/mod.ts",
 	"exports": {
 		".": "./src/mod.ts"
 	},
