@@ -1,6 +1,8 @@
 let currentMicrotaskId = 0;
 
-const microtaskRegistry = {};
+
+const microtaskRegistry: { [key: number]: boolean | undefined } = {};
+
 
 const queueClearableMicrotask = (callback: VoidFunction): number => {
 
@@ -13,7 +15,9 @@ const queueClearableMicrotask = (callback: VoidFunction): number => {
 	return microtaskId;
 }
 
+
 const clearMicrotask = (microtaskId: number | undefined): void => microtaskRegistry[microtaskId || -1] = undefined;
+
 
 export {
 	queueClearableMicrotask as queueMicrotask,
