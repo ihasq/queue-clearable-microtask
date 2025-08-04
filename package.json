@@ -1,12 +1,14 @@
 {
 	"name": "queue-clearable-microtask",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"type": "module",
 	"types": "./src/mod.ts",
 	"exports": {
 		".": "./src/mod.ts"
 	},
 	"author": "ihasq",
-	"keywords": ["queuemicrotask"],
+	"keywords": [
+		"queuemicrotask"
+	],
 	"license": "MIT"
 }
